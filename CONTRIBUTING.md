@@ -15,6 +15,18 @@ Use Helm and Bash, actionlint, Task v3, Lefthook v2 and Gitleaks v8.30 or newer.
 
 The staged scan covers only the index. Review the full diff before opening a pull request.
 
+## Verify the values contract
+
+Use [the consumer values](test/chart/values.yaml) and [the chart check](scripts/check-chart.sh) together. The script checks the rendered Pod spec for each Deployment.
+
+| Value of `serviceAccount.automountServiceAccountToken` | Expected output |
+| --- | --- |
+| `false` | The field is present and false |
+| `true` | The field is present and true |
+| `null` | The field is absent |
+
+For a new option, include a case that leaves it out. A consumer upgrading without a values change should be able to identify any difference in the rendered output.
+
 ## Pull requests
 
 1. Branch from the latest main. Keep each change focused.
