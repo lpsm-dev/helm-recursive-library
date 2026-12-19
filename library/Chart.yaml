@@ -1,7 +1,7 @@
 apiVersion: v2
 appVersion: 0.0.1
 description: Recursive helm chart library
-home: https://github.com/lpmatos/helm-library
+home: https://github.com/lpsm-dev/helm-recursive-library
 icon: https://cdn.icon-icons.com/icons2/2248/PNG/512/tools_icon_137091.png
 keywords:
   - common
@@ -11,6 +11,6 @@ maintainers:
     name: CI Monk
 name: common
 sources:
-  - https://github.com/lpmatos/helm-library
+  - https://github.com/lpsm-dev/helm-recursive-library
 type: library
 version: 0.0.1

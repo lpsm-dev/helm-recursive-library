@@ -1,0 +1,31 @@
+version: "3"
+
+tasks:
+  default:
+    desc: List available tasks
+    cmds:
+      - task --list
+
+  hooks:
+    desc: Install Lefthook in this checkout
+    cmds:
+      - lefthook install
+
+  staged:
+    desc: Check staged whitespace and scan staged changes for secrets
+    cmds:
+      - git diff --cached --check
+      - gitleaks git --pre-commit --staged --redact --no-banner .
+
+  test:
+    desc: Run project checks
+    cmds:
+      - actionlint
+      - bash scripts/check-chart.sh
+
+  check:
+    desc: Verify the working tree and run project checks
+    cmds:
+      - git diff --check
+      - task: staged
+      - task: test

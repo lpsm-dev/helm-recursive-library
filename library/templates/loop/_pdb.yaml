@@ -12,7 +12,7 @@ that are created within the common library.
 ---
 {{ $project := .gitlab.project | replace "/" "-" }}
 {{ $name := printf "%s-%s" $group $project }}
-apiVersion: policy/v1beta1
+apiVersion: {{ if semverCompare ">=1.21-0" $.Capabilities.KubeVersion.Version }}policy/v1{{ else }}policy/v1beta1{{ end }}
 kind: PodDisruptionBudget
 metadata:
   name: pdb-{{ $project }}
