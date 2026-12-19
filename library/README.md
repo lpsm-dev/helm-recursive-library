@@ -4,7 +4,7 @@
 
 Recursive helm chart library
 
-**Homepage:** <https://github.com/lpmatos/helm-library>
+**Homepage:** <https://github.com/lpsm-dev/helm-recursive-library>
 
 ## Maintainers
 
@@ -14,7 +14,7 @@ Recursive helm chart library
 
 ## Source Code
 
-* <https://github.com/lpmatos/helm-library>
+* <https://github.com/lpsm-dev/helm-recursive-library>
 
 ## Requirements
 

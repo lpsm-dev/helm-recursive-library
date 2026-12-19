@@ -18,6 +18,7 @@ image:
   pullPolicy: Always
 
 serviceAccount:
+  automountServiceAccountToken: false
   create: true
   name: "xpto-registry"
   imagePullSecrets:

@@ -76,6 +76,9 @@ spec:
         {{- toYaml . | nindent 8 }}
       {{- end }}
       serviceAccountName: {{ $serviceAccount }}
+      {{- if hasKey $.Values.serviceAccount "automountServiceAccountToken" }}
+      automountServiceAccountToken: {{ $.Values.serviceAccount.automountServiceAccountToken }}
+      {{- end }}
       containers:
       - name: {{ $name }}
         image: "{{ $image }}"
