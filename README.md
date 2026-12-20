@@ -13,9 +13,19 @@ helm template example test/chart --show-only templates/deployment.yaml
 
 The example sets `serviceAccount.automountServiceAccountToken` to `false`. Enable it only for workloads that need Kubernetes API access. Leaving the key unset preserves cluster defaults. Treat rendered Secret manifests as sensitive.
 
+## Check the rendered output
+
+The sample includes `auth` and `auth-sms` as separate applications. To inspect the documents for one template without printing entire manifests, run this after the dependency build above.
+
+```sh
+helm template example test/chart --show-only templates/deployment.yaml | grep '^kind: Deployment$'
+```
+
+Expect one line per application. For a clean-room check, run `bash scripts/check-chart.sh` instead. It copies the chart into a temporary directory and reports the number of deployments it verified.
+
 ## Local development
 
-Install Helm and Bash, [Task](https://taskfile.dev/), [Lefthook](https://lefthook.dev/), [Gitleaks](https://github.com/gitleaks/gitleaks) and [actionlint](https://github.com/rhysd/actionlint).
+Install Helm and Bash, [Task](https://taskfile.dev/), [Lefthook](https://lefthook.dev/), [Gitleaks](https://github.com/gitleaks/gitleaks) and [actionlint](https://github.com/rhysd/actionlint). For Git hooks, also install Python 3 and Commitizen (`cz`) as described in the [hook setup guide](.lefthook/README.md).
 
 ```sh
 task hooks
