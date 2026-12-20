@@ -3,6 +3,21 @@ pre-commit:
   jobs:
     - name: staged-checks
       run: task staged
+    - name: repository-rules
+      run: gitleaks git --pre-commit --staged --redact --no-banner --config .github/config/.gitleaks.toml .
+    - name: json
+      glob: "*.json"
+      run: |
+        for file in {staged_files}; do
+          python3 -I -m json.tool "$file" >/dev/null || exit 1
+        done
+    - name: index
+      run: python3 -I .lefthook/check-index.py
+
+commit-msg:
+  jobs:
+    - script: conventional-commit.sh
+      runner: sh
 
 pre-push:
   jobs:

@@ -17,10 +17,17 @@ tasks:
       - git diff --cached --check
       - gitleaks git --pre-commit --staged --redact --no-banner .
 
+  secret-detection:
+    desc: Scan committed history with the default and repository Gitleaks rules
+    cmds:
+      - gitleaks git --redact --no-banner --exit-code 17 --log-opts="--full-history --diff-merges=first-parent HEAD" .
+      - gitleaks git --redact --no-banner --exit-code 17 --log-opts="--full-history --diff-merges=first-parent HEAD" --config .github/config/.gitleaks.toml .
+
   test:
     desc: Run project checks
     cmds:
       - actionlint
+      - bash .github/tests/secret-detection.sh
       - bash scripts/check-chart.sh
 
   check:
@@ -28,4 +35,5 @@ tasks:
     cmds:
       - git diff --check
       - task: staged
+      - task: secret-detection
       - task: test
