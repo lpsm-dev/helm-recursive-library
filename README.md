@@ -25,7 +25,7 @@ Expect one line per application. For a clean-room check, run `bash scripts/check
 
 ## Local development
 
-Install Helm and Bash, [Task](https://taskfile.dev/), [Lefthook](https://lefthook.dev/), [Gitleaks](https://github.com/gitleaks/gitleaks) and [actionlint](https://github.com/rhysd/actionlint). For Git hooks, also install Python 3 and Commitizen (`cz`) as described in the [hook setup guide](.lefthook/README.md).
+Install Helm and Bash, [Task](https://taskfile.dev/), [Lefthook](https://lefthook.dev/), [Gitleaks](https://github.com/gitleaks/gitleaks) and [actionlint](https://github.com/rhysd/actionlint). For Git hooks, also install Python 3 as described in the [hook setup guide](.lefthook/README.md).
 
 ```sh
 task hooks
