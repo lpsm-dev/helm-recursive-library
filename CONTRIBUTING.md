@@ -4,7 +4,7 @@ Add a consumer example for new values. Check the rendered manifests with omitted
 
 ## Local checks
 
-Use Helm and Bash, actionlint, Task v3, Lefthook v2 and Gitleaks v8.30 or newer. For Git hooks, install Python 3 and Commitizen (`cz`). Review [the hook setup guide](.lefthook/README.md) and [the configuration](lefthook.yml) before running `task hooks`. If you already manage Git hooks, check your existing setup first. Running `task check` manually does not require hook installation.
+Use Helm and Bash, actionlint, Task v3, Lefthook v2 and Gitleaks v8.30 or newer. For Git hooks, install Python 3. Review [the hook setup guide](.lefthook/README.md) and [the configuration](lefthook.yml) before running `task hooks`. If you already manage Git hooks, check your existing setup first. Running `task check` manually does not require hook installation.
 
 | Command | When to use it |
 | --- | --- |
