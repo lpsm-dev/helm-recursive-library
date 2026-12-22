@@ -28,6 +28,6 @@
     "@semantic-release/release-notes-generator": "10.0.3",
     "commitizen": "4.2.5",
     "mega-linter-runner": "10.2.0",
-    "semantic-release": "19.0.5"
+    "semantic-release": "26.0.3"
   }
 }
