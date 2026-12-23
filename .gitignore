@@ -12,6 +12,9 @@
 *.tgz
 
 # Secrets path
+.env
+.env.*
+!.env.example
 .secrets/
 
 # General reports
