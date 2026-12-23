@@ -7,10 +7,9 @@ Render multiple applications from a single values file using shared Kubernetes t
 
 <!-- START_TABLE_OF_CONTENTS -->
 
-1\. [Helm recursive library](#helm-recursive-library)<br>
-&nbsp;&nbsp;&nbsp;1\.1. [1. Render the example](#1-render-the-example)<br>
-&nbsp;&nbsp;&nbsp;1\.2. [2. Check the rendered output](#2-check-the-rendered-output)<br>
-&nbsp;&nbsp;&nbsp;1\.3. [3. Local development](#3-local-development)<br>
+[1. Render the example](#1-render-the-example)<br>
+[2. Check the rendered output](#2-check-the-rendered-output)<br>
+[3. Local development](#3-local-development)<br>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
