@@ -5,7 +5,7 @@
 
 Render multiple applications from a single values file using shared Kubernetes templates.
 
-[CI](https://github.com/lpsm-dev/helm-recursive-library/actions/workflows/ci.yml)
+[![CI](https://github.com/lpsm-dev/helm-recursive-library/actions/workflows/ci.yml/badge.svg)](https://github.com/lpsm-dev/helm-recursive-library/actions/workflows/ci.yml)
 
 <!-- START_TABLE_OF_CONTENTS -->
 
