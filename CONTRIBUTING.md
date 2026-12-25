@@ -11,7 +11,7 @@ Use Helm and Bash, actionlint, Task v3, Lefthook v2 and Gitleaks v8.30 or newer.
 | `task hooks` | Install the repository hooks once per checkout |
 | `task staged` | Before committing, check staged whitespace and scan the index for secrets |
 | `task test` | Lint and render a temporary copy of the example with token mounts disabled and enabled. No cluster is required. |
-| `task check` | Before pushing, check unstaged whitespace, staged changes and project tests |
+| `task check` | Before pushing, check unstaged whitespace, staged changes and project tests. Independent checks run together. |
 
 The staged scan covers only the index. Review the full diff before opening a pull request.
 
